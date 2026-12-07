@@ -177,15 +177,12 @@ Outside the AI contributions documented here, I carried out the research indepen
 | File | Contribution |
 |---|---|
 | `tools/preflight.py` | Entire file; pre-submission checks and live-status ledger logic. |
-| `tools/build_submission_page.py` | Entire file; review page generation with fidelity assertions. |
 | `tools/sync_derived.py`, `tools/save_round.sh` | Entire files; derived-file synchronization and gated commits. |
-| `tools/rebuild_pdfs.py` | Entire file; attachment rebuild and staleness checks. |
 | `tools/build_attachment_pdf.py` | Reconstructed from bytecode, with a change to provenance bucketing. |
-| `tools/live_status_checks.json` | Register verifications for six patents. |
 | `stage5b_gate.py` | Advisory-check mechanism and method-of-treatment prompt correction. |
 | `stage6_selection.py` | Reserve capture replacing silent truncation. |
 | `tests/test_pipeline.py` | Six appended regression tests. |
-| `tools/README.md`, `tools/RANGE_AUDIT.md`, `PROPOSAL_PREP_PROMPT.md`, `SPONSOR_REVIEW_PROMPT.md` | Entire files. |
+| `tools/README.md` | Entire file. |
 | `challenges/*/08_proposal.md` | Drafted by the pipeline and substantially rewritten with AI assistance under my direction. |
 | `analysis/*/analysis*.py` | Range corrections and the selectivity model added to the cleaning-agents script. |
 
