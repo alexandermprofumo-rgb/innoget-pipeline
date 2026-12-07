@@ -1,0 +1,17 @@
+# Versions the test suite was run with (Python 3.11).
+anthropic==0.86.0
+httpx==0.28.1
+requests==2.33.0
+numpy==2.4.4
+
+# Similarity ranking; without these the pipeline falls back to rank fusion.
+faiss-cpu==1.13.2
+sentence-transformers==5.5.0
+
+# Stage 7b analysis scripts and the mock analysis.
+matplotlib==3.11.1
+scipy==1.17.1
+
+# tools/build_attachment_pdf.py (not covered by the tests)
+reportlab==5.0.1
+Pygments==2.20.0

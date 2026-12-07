@@ -1,0 +1,133 @@
+[
+  {
+    "patent_id": "US4123456",
+    "title": "Waterfall batter applicator for food pieces",
+    "abstract": "A batter application apparatus in which a curtain of batter falls onto food pieces carried on a conveyor beneath the curtain. Excess batter is collected in a sump and recirculated by pump to the header.",
+    "assignee": "Food Machinery Corp",
+    "filing_date": "1978-04-11",
+    "grant_date": "1979-10-31",
+    "jurisdiction": "US",
+    "match_terms": ["batter", "coating", "food", "waterfall", "applicator", "conveyor"],
+    "claims": [
+      {"claim_number": 1, "text": "A batter application apparatus comprising a header forming a falling curtain of batter and a conveyor passing food pieces beneath said curtain."}
+    ]
+  },
+  {
+    "patent_id": "US4222333",
+    "title": "Breading machine with vibratory distribution",
+    "abstract": "A breading machine distributing dry crumb over food pieces using a vibratory bed. Coverage is improved by agitation of the crumb layer beneath the conveyor.",
+    "assignee": "Breading Systems Inc",
+    "filing_date": "1980-02-20",
+    "grant_date": "1981-06-16",
+    "jurisdiction": "US",
+    "match_terms": ["breading", "machine", "coverage", "food", "conveyor", "uniform"],
+    "claims": [
+      {"claim_number": 1, "text": "A breading apparatus comprising a vibratory crumb bed and a conveyor."}
+    ]
+  },
+  {
+    "patent_id": "US5011222",
+    "title": "Tempura coating apparatus with recirculating batter tank",
+    "abstract": "Apparatus for applying tempura coating to seafood pieces, comprising a recirculating batter tank, an immersion section and a drain section for removing excess coating.",
+    "assignee": "Marine Foods KK",
+    "filing_date": "1989-07-03",
+    "grant_date": "1991-04-30",
+    "jurisdiction": "US",
+    "match_terms": ["tempura", "coating", "apparatus", "batter", "seafood"],
+    "claims": [
+      {"claim_number": 1, "text": "A tempura coating apparatus comprising a recirculating batter tank and an immersion section."}
+    ]
+  },
+  {
+    "patent_id": "US4555777",
+    "title": "Electrostatic powder coating of irregular metal substrates",
+    "abstract": "A method of electrostatic powder coating in which charged powder particles are attracted to an irregular grounded substrate, producing uniform film build on complex geometry including recesses and edges without per-part fixturing.",
+    "assignee": "Finishing Technologies Ltd",
+    "filing_date": "1983-09-14",
+    "grant_date": "1985-11-26",
+    "jurisdiction": "US",
+    "match_terms": ["electrostatic", "powder", "coating", "irregular", "substrate", "uniform", "automotive", "finishing"],
+    "claims": [
+      {"claim_number": 1, "text": "A method of coating an irregular substrate comprising charging particles of a coating material and attracting said particles to a grounded substrate."}
+    ]
+  },
+  {
+    "patent_id": "US4888999",
+    "title": "Closed-loop film coating control for pharmaceutical tablets",
+    "abstract": "A tablet film coating system in which spray rate is modulated in proportion to a measured substrate profile, holding film thickness within tolerance across a tablet bed of varying geometry. A sensor upstream of the spray head measures profile and a controller adjusts deposition rate continuously.",
+    "assignee": "Pharma Process Systems",
+    "filing_date": "1986-01-22",
+    "grant_date": "1988-08-09",
+    "jurisdiction": "US",
+    "match_terms": ["tablet", "film", "coating", "pharmaceutical", "spray", "rate", "uniformity", "thickness", "control", "profile", "deposition"],
+    "claims": [
+      {"claim_number": 1, "text": "A coating method wherein deposition rate is modulated in proportion to the measured substrate profile."},
+      {"claim_number": 4, "text": "The method of claim 1 wherein the conveyor advances continuously beneath the applicator head."}
+    ]
+  },
+  {
+    "patent_id": "US5333444",
+    "title": "Selective conformal coating deposition for electronic assemblies",
+    "abstract": "Apparatus for selective conformal coating of populated circuit assemblies, using a programmable dispense head and vision feedback to achieve consistent coating thickness over components of differing height without masking.",
+    "assignee": "Electronics Coating Corp",
+    "filing_date": "1992-05-18",
+    "grant_date": "1994-08-02",
+    "jurisdiction": "US",
+    "match_terms": ["conformal", "coating", "selective", "deposition", "assembly", "electronics", "thickness", "vision", "feedback"],
+    "claims": [
+      {"claim_number": 1, "text": "Apparatus comprising a programmable dispense head and vision feedback controlling coating thickness."}
+    ]
+  },
+  {
+    "patent_id": "US5666888",
+    "title": "Rotary atomiser with film thickness feedback control",
+    "abstract": "An industrial painting system employing a rotary atomiser whose output is regulated by downstream film thickness measurement, correcting for overlap variation across a moving irregular workpiece.",
+    "assignee": "Industrial Paint Systems",
+    "filing_date": "1994-11-30",
+    "grant_date": "1997-02-11",
+    "jurisdiction": "US",
+    "match_terms": ["rotary", "atomiser", "film", "thickness", "feedback", "spray", "uniformity", "painting", "overlap", "control"],
+    "claims": [
+      {"claim_number": 1, "text": "A painting system comprising a rotary atomiser and a downstream film thickness sensor regulating atomiser output."}
+    ]
+  },
+  {
+    "patent_id": "US5777111",
+    "title": "Viscous fluid metering and dispensing rate control",
+    "abstract": "A metering system for viscous shear-thinning adhesives, maintaining constant volumetric dispensing rate as fluid viscosity changes with temperature. A positive displacement pump is corrected by inline viscometry.",
+    "assignee": "Sealant Dispensing Ltd",
+    "filing_date": "1995-03-07",
+    "grant_date": "1997-09-23",
+    "jurisdiction": "US",
+    "match_terms": ["viscous", "fluid", "metering", "dispensing", "rate", "control", "adhesives", "sealants", "viscosity", "temperature", "shear"],
+    "claims": [
+      {"claim_number": 1, "text": "A metering system comprising a positive displacement pump and an inline viscometer correcting dispensing rate."}
+    ]
+  },
+  {
+    "patent_id": "US6111222",
+    "title": "Fluidised bed particle coating for shear thinning suspensions",
+    "abstract": "A fluidised bed process for coating particulate substrates with shear-thinning suspensions, maintaining coating uniformity through control of fluidisation velocity and suspension delivery.",
+    "assignee": "Chemical Process Engineering AG",
+    "filing_date": "1998-06-25",
+    "grant_date": "2000-12-05",
+    "jurisdiction": "US",
+    "match_terms": ["fluidised", "bed", "particle", "coating", "shear", "thinning", "suspension", "chemical", "uniformity"],
+    "claims": [
+      {"claim_number": 1, "text": "A fluidised bed coating process wherein fluidisation velocity is controlled to maintain coating uniformity."}
+    ]
+  },
+  {
+    "patent_id": "US6333555",
+    "title": "Dip coating withdrawal rate control for optical substrates",
+    "abstract": "A dip coating method for optical components in which withdrawal rate is controlled against measured solution viscosity to produce films of specified thickness.",
+    "assignee": "Optical Coatings Inc",
+    "filing_date": "1999-10-12",
+    "grant_date": "2002-03-19",
+    "jurisdiction": "US",
+    "match_terms": ["dip", "coating", "withdrawal", "rate", "viscosity", "control", "optical", "thickness"],
+    "claims": [
+      {"claim_number": 1, "text": "A dip coating method wherein withdrawal rate is controlled responsive to measured viscosity."}
+    ]
+  }
+]
